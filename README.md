@@ -90,7 +90,8 @@ Decisions:
   requests and checked by the tests and the build. Rejected: fetching projects from the GitHub
   API, a runtime dependency whose content no test sees.
 - **The domain is shared.** `brunogutierre.github.io` also serves `/AdvancedSudoku/`,
-  `/Tessera/`, `/TesseraThemes/` and `/hire-gts-quebec/` from other repositories, and the
+  `/Tessera/`, `/TesseraShowcase/`, `/TesseraThemes/` and `/hire-gts-quebec/` from other
+  repositories, and the
   Android app links file (see
   [Android App Links](#android-app-links)). So: no service worker, browser storage keys prefixed
   `bgsite:v1:`, and a dist check that fails if the build would publish anything under those
@@ -187,7 +188,7 @@ The site is built once per language with `@angular/localize`:
 - any internal link, hreflang URL, asset or link preview image, or any link of a language's feed,
   does not resolve to a served file;
 - a folder would shadow a path another repository publishes on this domain (`FOREIGN_PATHS`:
-  `/AdvancedSudoku/`, `/Tessera/`, `/TesseraThemes/`, `/hire-gts-quebec/`).
+  `/AdvancedSudoku/`, `/Tessera/`, `/TesseraShowcase/`, `/TesseraThemes/`, `/hire-gts-quebec/`).
 
 ## Content
 

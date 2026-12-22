@@ -22,6 +22,7 @@ export const LOCALE_DIRS = { '': 'en', pt: 'pt-BR', fr: 'fr' };
 export const FOREIGN_PATHS = [
   '/AdvancedSudoku/',
   '/Tessera/',
+  '/TesseraShowcase/',
   '/TesseraThemes/',
   '/hire-gts-quebec/',
 ];
