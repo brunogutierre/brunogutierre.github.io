@@ -25,6 +25,7 @@ export const FOREIGN_PATHS = [
   '/TesseraShowcase/',
   '/TesseraThemes/',
   '/hire-gts-quebec/',
+  '/radar-vagas-canada/',
 ];
 
 const REFERENCE_TAG = /<(?:a|link|script|img|source)\b[^>]*>/gi;
