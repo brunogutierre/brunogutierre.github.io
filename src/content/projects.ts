@@ -105,6 +105,19 @@ export const PROJECTS: readonly Project[] = [
     ],
   },
   {
+    id: 'atlasmtl',
+    name: 'AtlasMTL',
+    icon: 'map',
+    summary: {
+      en: 'An AI assistant for Montréal open data: ask a question in plain language, and a Claude agent calls typed PostGIS tools and streams the answer onto a map. Each answer has a cap on tool and model calls, and rate limits, daily budgets and an answer cache keep the cost bounded.',
+      'pt-BR':
+        'Um assistente com IA sobre os dados abertos de Montreal: você pergunta em linguagem natural, e um agente Claude chama ferramentas PostGIS tipadas e transmite a resposta para um mapa. Cada resposta tem um limite de chamadas de ferramentas e do modelo, e limites de uso, orçamentos diários e um cache de respostas mantêm o custo sob controle.',
+      fr: 'Un assistant IA sur les données ouvertes de Montréal : posez une question en langage courant, et un agent Claude appelle des outils PostGIS typés et diffuse la réponse sur une carte. Chaque réponse a un plafond d’appels d’outils et de modèle, et des limites d’usage, des budgets quotidiens et un cache de réponses gardent le coût maîtrisé.',
+    },
+    stack: ['Java 25', 'Spring Boot 4', 'Spring AI', 'PostGIS', 'Angular 22', 'MapLibre'],
+    links: [{ kind: 'source', url: `${GITHUB}/AtlasMTL` }],
+  },
+  {
     id: 'pokerol',
     name: 'PokeRol',
     icon: 'book-open',
@@ -158,6 +171,38 @@ export const PROJECTS: readonly Project[] = [
     ],
   },
   {
+    id: 'tessera-showcase',
+    name: 'Northvale Bank',
+    icon: 'landmark',
+    summary: {
+      en: 'A demo digital bank in React, built only with the Tessera packages published on npm: overview, transactions, transfers and settings, in light and dark and right to left. Tested end to end with accessibility checks and Lighthouse budgets in CI.',
+      'pt-BR':
+        'Um banco digital de demonstração em React, feito só com os pacotes do Tessera publicados no npm: visão geral, transações, transferências e configurações, em modo claro e escuro e da direita para a esquerda. Testado de ponta a ponta, com verificações de acessibilidade e orçamentos de Lighthouse no CI.',
+      fr: 'Une banque numérique de démonstration en React, bâtie uniquement avec les paquets Tessera publiés sur npm : aperçu, transactions, virements et paramètres, en mode clair et sombre et de droite à gauche. Testée de bout en bout, avec des vérifications d’accessibilité et des budgets Lighthouse en CI.',
+    },
+    stack: ['React 19', 'TypeScript', 'Vite', 'Tessera React', 'Playwright', 'axe'],
+    links: [
+      { kind: 'live', url: 'https://brunogutierre.github.io/TesseraShowcase/' },
+      { kind: 'source', url: `${GITHUB}/TesseraShowcase` },
+    ],
+  },
+  {
+    id: 'hire-gts-quebec',
+    name: 'Hiring through the Global Talent Stream',
+    icon: 'book-open',
+    summary: {
+      en: 'A one-page guide, in English and French, for Quebec employers who want to hire a developer who already works here on a closed work permit: the Global Talent Stream steps, who does what, costs and timelines, each fact linked to its official source.',
+      'pt-BR':
+        'Um guia de uma página, em inglês e francês, para empresas do Québec que querem contratar um desenvolvedor que já trabalha aqui com permis de trabalho fechado: as etapas do Global Talent Stream, quem faz o quê, custos e prazos, cada fato com link para a fonte oficial.',
+      fr: 'Un guide d’une page, en anglais et en français, pour les employeurs québécois qui veulent embaucher un développeur déjà ici avec un permis de travail fermé : les étapes du Volet des talents mondiaux, qui fait quoi, les coûts et les délais, chaque fait lié à sa source officielle.',
+    },
+    stack: ['Angular 22', 'Prerendering', '@angular/localize', 'Vitest'],
+    links: [
+      { kind: 'live', url: 'https://brunogutierre.github.io/hire-gts-quebec/' },
+      { kind: 'source', url: `${GITHUB}/hire-gts-quebec` },
+    ],
+  },
+  {
     id: 'simple-url',
     name: 'SimpleURL',
     icon: 'link',
@@ -195,6 +240,20 @@ export const PROJECTS: readonly Project[] = [
     },
     stack: ['Angular 22', 'Prerendering', '@angular/localize', 'GitHub Actions'],
     links: [{ kind: 'source', url: `${GITHUB}/brunogutierre.github.io` }],
+  },
+  {
+    id: 'radar-vagas',
+    name: 'Radar de Vagas',
+    icon: 'briefcase',
+    inProgress: true,
+    summary: {
+      en: 'A personal job radar for Canada. A daily GitHub Actions run collects openings from Job Bank and company career boards (Greenhouse, Lever, Ashby, SmartRecruiters) at employers with a record of hiring from abroad, scores them against each résumé without AI, and an Angular app tracks every application.',
+      'pt-BR':
+        'Um radar pessoal de vagas no Canadá. Uma execução diária no GitHub Actions coleta vagas do Job Bank e dos quadros de vagas das empresas (Greenhouse, Lever, Ashby, SmartRecruiters) em empregadores que já contrataram estrangeiros, avalia cada uma contra cada currículo sem IA, e um app Angular acompanha cada candidatura.',
+      fr: 'Un radar d’emplois personnel pour le Canada. Une exécution quotidienne dans GitHub Actions collecte les offres du Guichet-Emplois et des pages carrières des entreprises (Greenhouse, Lever, Ashby, SmartRecruiters) chez des employeurs qui ont déjà embauché à l’étranger, les évalue selon chaque CV sans IA, et une application Angular suit chaque candidature.',
+    },
+    stack: ['Python', 'PostgreSQL', 'Supabase', 'GitHub Actions', 'Angular 22'],
+    links: [{ kind: 'source', url: `${GITHUB}/radar-vagas-canada` }],
   },
   {
     id: 'mtg-to-rpg',

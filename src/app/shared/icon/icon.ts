@@ -6,16 +6,19 @@ export const ICON_NAMES = [
   'arrow-right',
   'book-open',
   'braces',
+  'briefcase',
   'chevron',
   'dices',
   'external-link',
   'github',
   'globe',
   'grid',
+  'landmark',
   'layers',
   'link',
   'linkedin',
   'mail',
+  'map',
   'moon',
   'package',
   'printer',
@@ -66,6 +69,10 @@ const FILLED: ReadonlySet<IconName> = new Set(['github', 'linkedin']);
           <path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1" />
           <path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1" />
         }
+        @case ('briefcase') {
+          <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+          <rect width="20" height="14" x="2" y="6" rx="2" />
+        }
         @case ('dices') {
           <rect x="2" y="10" width="12" height="12" rx="2" />
           <path d="m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6" />
@@ -75,6 +82,16 @@ const FILLED: ReadonlySet<IconName> = new Set(['github', 'linkedin']);
           <path d="M15 3h6v6" />
           <path d="M10 14 21 3" />
           <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+        }
+        @case ('landmark') {
+          <path d="M3 22h18M6 18v-7m4 7v-7m4 7v-7m4 7v-7" />
+          <path d="M12 2 20 7H4z" />
+        }
+        @case ('map') {
+          <path
+            d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"
+          />
+          <path d="M15 5.764v15M9 3.236v15" />
         }
         @case ('globe') {
           <circle cx="12" cy="12" r="10" />
